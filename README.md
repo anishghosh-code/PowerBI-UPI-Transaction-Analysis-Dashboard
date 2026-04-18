@@ -42,10 +42,10 @@ This project is an interactive Power BI dashboard designed to analyze UPI transa
 
 ## 🛠️ Technology Stack
 
-| Microsoft Power BI | Dashboard & Visualization |
-| DAX (Data Analysis Expressions) | Data Calculations |
-| Power Query | Data Transformation |
-| CSV Dataset (PhonePe UPI Transactions) | Data Source |
+- Microsoft Power BI
+- DAX (Data Analysis Expressions)
+- Power Query
+- CSV Dataset (PhonePe UPI Transactions)
 
 ---
 
@@ -74,10 +74,9 @@ This project is an interactive Power BI dashboard designed to analyze UPI transa
 
 ## 👨‍💻 Author
 
-| Name | Anish Ghosh |
-| Roll Number | 2306100 |
-| Course | B.Tech (Information Technology) |
-
+- Name : Anish Ghosh
+- Roll Number : 2306100
+- Course : B.Tech (Information Technology)
 ---
 
 ## ⭐ Conclusion
